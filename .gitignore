@@ -1,0 +1,16 @@
+.auth/
+.state/
+.claude/
+__pycache__/
+lib/__pycache__/
+*.pyc
+tmp_*.md
+tmp_*.json
+tmp_*/
+project_summaries.txt
+nul
+config.json
+content_briefs/
+prompts/
+tasks/
+tmp_*.txt

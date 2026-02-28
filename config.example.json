@@ -1,0 +1,12 @@
+{
+  "project_roots": [
+    "~/projects",
+    "~/code"
+  ],
+  "journal_doc_id": "YOUR_JOURNAL_DOC_ID_HERE",
+  "linkedin_doc_id": "YOUR_LINKEDIN_DOC_ID_HERE",
+  "journal_doc_title": "Dev Journal — Your Name",
+  "linkedin_doc_title": "Technical Portfolio — LinkedIn Ready",
+  "credentials_path": "path/to/your/credentials.json",
+  "token_path": ".auth/token.json"
+}
